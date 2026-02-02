@@ -28,6 +28,17 @@ Double-click or run the included PowerShell script:
 
 This will launch both the backend (API) and frontend (UI) in separate windows.
 
+### Linux / macOS
+
+Run the included bash script:
+
+```bash
+chmod +x start-dashboard.sh
+./start-dashboard.sh
+```
+
+This will start both services. Press `Ctrl+C` to stop them.
+
 ### Manual Setup
 
 #### Backend
